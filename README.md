@@ -1,12 +1,12 @@
-<h1 align="center">Hi, I'm Pratyusha 👋</h1>
+<h1 align="center">Hi, I'm KN Pratyusha 👋</h1>
 
 <p align="center">
   <b>AI Engineer</b> — I build production-minded LLM systems: autonomous agents, grounded RAG, and domain AI for regulated, real-world problems.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/knpratyusha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:kanchi.pratyusha@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=KNPratyusha&style=flat&color=blue" alt="Profile views">
 </p>
 
