@@ -1,0 +1,65 @@
+<h1 align="center">Hi, I'm Pratyusha 👋</h1>
+
+<p align="center">
+  <b>AI Engineer</b> — I build production-minded LLM systems: autonomous agents, grounded RAG, and domain AI for regulated, real-world problems.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=KNPratyusha&style=flat&color=blue" alt="Profile views">
+</p>
+
+---
+
+### 🚀 What I do
+
+I focus on the hard part of applied AI — making LLMs **reliable** instead of just impressive in a demo.
+
+- 🤖 **Agentic systems** — agents that pick the right tool, hold conversational memory, and reason through multi-step tasks
+- 📚 **Grounded RAG** — retrieval pipelines that answer *only* from source documents, with page-level citations to kill hallucinations
+- 🏛️ **Domain AI** — applying LLMs to regulated spaces (ESG / sustainability compliance) where correctness is non-negotiable
+- 🧪 **Eval-first prompting** — structured outputs, JSON schemas, and prompts I can actually measure
+
+---
+
+### 📌 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[ai-esg-tool](https://github.com/KNPratyusha/ai-esg-tool)** | A document-grounded ESG compliance assistant for Indian companies. Answers BRSR/SEBI questions **straight from the source PDF with exact page citations** — built to minimize hallucination in a regulatory setting. | `Gemini` · `ChromaDB` · `Sentence Transformers` · `PyMuPDF` |
+| **[ai-agent-projects](https://github.com/KNPratyusha/ai-agent-projects)** | An AI-engineering sprint: a memory-backed chatbot, a CV→JSON analyzer with job-fit scoring, a tool-selecting agent (calculator / weather / search), and a RAG implementation. | `Python` · `Groq` · `LLMs` · `Tool Use` |
+| **[ipl-top-trumps-2026](https://github.com/KNPratyusha/ipl-top-trumps-2026)** | A mobile-first card-battle game architected as a **3-agent workflow** (stat curator → UI generator → game engine), zero framework, zero build step, with live QR card unlocking. | `Vanilla JS` · `HTML/CSS` · `html5-qrcode` |
+
+---
+
+### 🛠️ Tech I work with
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/LLMs-Gemini%20%7C%20Groq-8A2BE2?style=flat">
+  <img src="https://img.shields.io/badge/RAG-FF6F00?style=flat">
+  <img src="https://img.shields.io/badge/ChromaDB-4B32C3?style=flat">
+  <img src="https://img.shields.io/badge/Sentence_Transformers-EE4C2C?style=flat">
+  <img src="https://img.shields.io/badge/Prompt_Engineering-10A37F?style=flat">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">
+</p>
+
+---
+
+### 🧭 How I build
+
+> I care less about wiring an API to a chat box, and more about: *Can I trust the output? Can I measure it? Does it cite its source?* My projects lean on grounding, structured outputs, and clear agent responsibilities — the things that separate a demo from something you'd ship.
+
+---
+
+### 📈 GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KNPratyusha&layout=compact&theme=default&hide_border=true&langs_count=6" alt="Top languages">
+</p>
+
+---
+
+<p align="center"><i>Currently building grounded, agentic AI — and looking to do it at a team that takes reliability seriously. Let's talk.</i></p>
