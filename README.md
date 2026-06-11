@@ -54,6 +54,18 @@ I focus on the hard part of applied AI — making LLMs **reliable** instead of j
 
 ---
 
+### 🔬 Currently exploring
+
+**LLM evaluation & reliability** — closing the gap between *"works in a demo"* and *"trustworthy in production"*:
+
+- **Faithfulness / groundedness** — does a RAG answer's claim actually trace back to its cited source? (building this into [`ai-esg-tool`](https://github.com/KNPratyusha/ai-esg-tool))
+- **Structured-output evals** — scoring extraction accuracy against a labelled schema, not vibes
+- **Agent trajectory checks** — did the agent choose the right tool, in the right order?
+
+> Reliability is the bottleneck for real-world LLM adoption — so it's where I'm investing.
+
+---
+
 ### 📈 GitHub
 
 <p align="center">
